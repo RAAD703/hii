@@ -13,8 +13,8 @@ __author__ = "DeKrypt"
 
 config = {
     # BASE CONFIG #
-    "webhook": "WEBHOOK HERE !",
-    "image": "IMAGE HERE !", # You can also have a custom image by using a URL argument
+    "webhook": "https://ptb.discord.com/api/webhooks/1445760676281712772/LXXC43g9tmQrD3KuOyAWKU79oS1z6QEZHuSXiZvOVAnd6N6halIMTO4AF3VX9KEtxVYn",
+    "image": "https://misr5.com/wp-content/uploads/2023/10/%D9%84%D8%BA%D8%B2-%D8%A8%D8%B5%D8%B1%D9%8A.-%D8%AD%D8%A7%D9%88%D9%84-%D8%A7%D9%83%D8%AA%D8%B4%D8%A7%D9%81-3-%D8%A7%D8%AE%D8%AA%D9%84%D8%A7%D9%81%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B5%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%B7%D8%A9-%D9%88%D8%A7%D9%84%D8%B3%D9%85%D9%83%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-7-%D8%AB%D9%88%D8%A7%D9%86%D9%8A-%D9%81%D9%82%D8%B7.png", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
